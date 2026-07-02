@@ -1,0 +1,5 @@
+&lt;svg width="400" height="400" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;rect width="400" height="400" fill="#F5F1E8"/&gt;
+  &lt;text x="200" y="180" font-size="28" fill="#2D5016" text-anchor="middle" font-family="Georgia"&gt;NO IMAGE&lt;/text&gt;
+  &lt;text x="200" y="220" font-size="28" fill="#2D5016" text-anchor="middle" font-family="Georgia"&gt;AVAILABLE&lt;/text&gt;
+&lt;/svg&gt;
